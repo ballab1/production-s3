@@ -25,7 +25,7 @@ function initialize_jenkins_home()
         cp "${config_dir}/"*.jar "${jenkins_home}/war/WEB-INF/lib/"
     fi
 
-    local -r host_ip=$(environ.ipAddress)
+    local -r host_ip=$(environ::ipAddress)
 
     while read -r xml; do
 
